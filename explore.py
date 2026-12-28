@@ -5,4 +5,4 @@ test = pd.read_csv("data/KDDTest+.txt", header=None)
 
 print(train.shape, test.shape)
 print(train.head())
-print(train[41].value_counts().head(10))   # columna 41: la etiqueta
+print(train[41].value_counts().head(10))   # column 41: the label
